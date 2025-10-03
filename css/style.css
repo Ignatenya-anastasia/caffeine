@@ -1,0 +1,543 @@
+@font-face {
+  font-family: Playfair Display;
+  src: url(/fonts/PlayfairDisplay-Bold.ttf);
+  font-weight: 700;
+}
+@font-face {
+  font-family: Clicker Script;
+  src: url(/fonts/ClickerScript-Regular.ttf);
+  font-weight: 400;
+}
+@font-face {
+  font-family: Playfair Display;
+  src: url(/fonts/PlayfairDisplay-Medium.ttf);
+  font-weight: 500;
+}
+@font-face {
+  font-family: Playfair Display;
+  src: url(/fonts/PlayfairDisplay-Regular.ttf);
+  font-weight: 400;
+}
+* {
+  margin: 0;
+  padding: 0;
+  border: none;
+  -webkit-box-sizing: border-box;
+          box-sizing: border-box;
+  background-color: transparent;
+}
+
+body {
+  background-color: #FFFFFF;
+}
+
+.main-container {
+  max-width: 100%;
+  background-image: url(/picture/background.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+header {
+  padding-top: 20px;
+  max-width: 1180px;
+  margin: auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+header img {
+  width: 94px;
+  height: 46px;
+}
+header nav {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 42px;
+}
+header nav p {
+  font: 500 14px Playfair Display;
+  color: #FFFFFF;
+}
+header .buttons button {
+  width: 100px;
+  height: 48px;
+  font: 500 14px Playfair Display;
+  color: #FFFFFF;
+}
+header .buttons button:last-child {
+  border-radius: 24px;
+  background-color: #F9C06A;
+  -webkit-box-shadow: 0px 6px 12px 0px rgba(249, 192, 106, 0.2196078431);
+          box-shadow: 0px 6px 12px 0px rgba(249, 192, 106, 0.2196078431);
+  color: #1E1E1E;
+}
+
+.preview {
+  padding-top: 116px;
+  max-width: 1180px;
+  margin: auto;
+}
+.preview .preview-info {
+  padding-bottom: 95px;
+  max-width: 50%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+}
+.preview .preview-info .pr-title {
+  font: 500 22px Playfair Display;
+  color: #FFFFFF;
+}
+.preview .preview-info h1 {
+  font: 400 220px Clicker Script;
+  color: #FFFFFF;
+}
+.preview .preview-info p {
+  font: 400 20px Playfair Display;
+  color: #FFFFFF;
+}
+.preview .preview-info button {
+  margin-top: 20px;
+  width: 134px;
+  height: 48px;
+  border-radius: 24px;
+  background-color: #F9C06A;
+  -webkit-box-shadow: 0px 6px 12px 0px rgba(249, 192, 106, 0.2196078431);
+          box-shadow: 0px 6px 12px 0px rgba(249, 192, 106, 0.2196078431);
+  font: 700 16px Playfair Display;
+  color: #1E1E1E;
+}
+
+.favorite {
+  padding-top: 82px;
+  max-width: 1180px;
+  margin: auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 95px;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.favorite .fav-info {
+  max-width: 50%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 29px;
+}
+.favorite .fav-info .fav-title {
+  font: 700 54px Playfair Display;
+  color: #603809;
+}
+.favorite .fav-info p {
+  font: 400 20px Playfair Display;
+  color: #707070;
+}
+.favorite .fav-info button {
+  width: 134px;
+  height: 48px;
+  border-radius: 24px;
+  background-color: #F9C06A;
+  -webkit-box-shadow: 0px 6px 12px 0px rgba(249, 192, 106, 0.2196078431);
+          box-shadow: 0px 6px 12px 0px rgba(249, 192, 106, 0.2196078431);
+  font: 700 16px Playfair Display;
+  color: #1E1E1E;
+}
+.favorite img {
+  width: 500px;
+  height: 484px;
+}
+
+.menu {
+  padding-top: 82px;
+  max-width: 1180px;
+  margin: auto;
+}
+.menu .menu-title {
+  padding-bottom: 16px;
+  text-align: center;
+  font: 700 54px Playfair Display;
+  color: #603809;
+}
+.menu p {
+  text-align: center;
+  font: 400 20pxPlayfair Display;
+  color: #707070;
+}
+.menu .menu-coffe {
+  padding-top: 32px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 20px;
+}
+.menu .menu-coffe .main {
+  position: relative;
+  background-color: #FFF9F1;
+  border: 1px solid rgba(249, 192, 106, 0.4196078431);
+}
+.menu .menu-coffe .main button {
+  position: absolute;
+  bottom: -25px;
+  left: 73px;
+  width: 134px;
+  height: 48px;
+  background-color: #F9C06A;
+  border-radius: 24px;
+  -webkit-box-shadow: 0px 6px 12px 0px rgba(249, 192, 106, 0.2196078431);
+          box-shadow: 0px 6px 12px 0px rgba(249, 192, 106, 0.2196078431);
+  font: 700 16px Playfair Display;
+  color: #1E1E1E;
+}
+.menu .menu-coffe .main .info {
+  padding-top: 14px;
+  padding-bottom: 42px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 6px;
+}
+.menu .menu-coffe .main .info:first-child {
+  font: 700 22px Playfair Display;
+  color: #603809;
+}
+.menu .menu-coffe .main .info p {
+  font: 400 16px Playfair Display;
+  color: #1E1E1E;
+}
+.menu .menu-coffe .main .info :last-child {
+  font: 700 18px Playfair Display;
+  color: #603809;
+}
+
+.different {
+  padding-top: 82px;
+  max-width: 1180px;
+  margin: auto;
+}
+.different .tittle {
+  font: 700 54px Playfair Display;
+  color: #603809;
+  text-align: center;
+  padding-bottom: 16px;
+}
+.different p {
+  font: 400 20px Playfair Display;
+  color: #707070;
+  text-align: center;
+}
+.different .different-blocks {
+  padding-top: 32px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 20px;
+}
+.different .different-blocks .info:first-child {
+  background-color: #FFEED8;
+}
+.different .different-blocks .info {
+  width: 280px;
+  height: 284px;
+  padding: 36px 40px;
+  background-color: #FFF9F1;
+  border: 1px solid rgba(249, 192, 106, 0.4196078431);
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+  -webkit-box-pack: center;
+      -ms-flex-pack: center;
+          justify-content: center;
+}
+.different .different-blocks .info img {
+  width: 88px;
+  height: 88px;
+}
+.different .different-blocks .info div {
+  padding-top: 25px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 8px;
+}
+.different .different-blocks .info div p:first-child {
+  font: 700 28px Playfair Display;
+  color: #603809;
+}
+.different .different-blocks .info div p {
+  font: 400 20px Playfair Display;
+  color: #707070;
+}
+.different .different-foot {
+  padding-top: 32px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 24px;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.different .different-foot p {
+  max-width: 50%;
+  font: 400 20px Playfair Display;
+  color: #707070;
+}
+.different .different-foot p span {
+  font: 700 30px Playfair Display;
+  color: #603809;
+}
+.different .different-foot button {
+  width: 134px;
+  height: 48px;
+  background-color: #F9C06A;
+  border-radius: 24px;
+  -webkit-box-shadow: 0px 6px 12px 0px rgba(249, 192, 106, 0.2196078431);
+          box-shadow: 0px 6px 12px 0px rgba(249, 192, 106, 0.2196078431);
+  font: 700 16px Playfair Display;
+  color: #1E1E1E;
+}
+
+.amazing {
+  margin-top: 82px;
+  background-image: url(/picture/amazing/Group\ 38.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.amazing .amazing-container {
+  max-width: 1180px;
+  margin: auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 225px;
+  padding-top: 54px;
+  padding-bottom: 54px;
+  -webkit-box-align: center;
+      -ms-flex-align: center;
+          align-items: center;
+}
+.amazing .amazing-container .info {
+  max-width: 50%;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 22px;
+}
+.amazing .amazing-container .info h3 {
+  font: 700 54px Playfair Display;
+  color: #FFFFFF;
+}
+.amazing .amazing-container .info p {
+  font: 400 20px Playfair Display;
+  color: #FFFFFF;
+}
+.amazing .amazing-container .info button {
+  width: 134px;
+  height: 48px;
+  background-color: #F9C06A;
+  -webkit-box-shadow: 0px 6px 12px 0px rgba(249, 192, 106, 0.2196078431);
+          box-shadow: 0px 6px 12px 0px rgba(249, 192, 106, 0.2196078431);
+  border-radius: 24px;
+  font: 700 16px Playfair Display;
+  color: #1E1E1E;
+}
+
+.about {
+  padding-top: 82px;
+  max-width: 1180px;
+  margin: auto;
+}
+.about h3 {
+  font: 700 54px Playfair Display;
+  color: #603809;
+  text-align: center;
+  padding-bottom: 16px;
+}
+.about p {
+  font: 400 20px Playfair Display;
+  color: #707070;
+  text-align: center;
+}
+.about .info {
+  margin-top: 45px;
+  position: relative;
+  background-color: #FFF9F1;
+  border: 1px solid rgba(249, 192, 106, 0.4196078431);
+}
+.about .info button {
+  width: 82px;
+  height: 82px;
+  background-color: #F9C06A;
+  -webkit-box-shadow: 0px 6px 12px 0px rgba(249, 192, 106, 0.2196078431);
+          box-shadow: 0px 6px 12px 0px rgba(249, 192, 106, 0.2196078431);
+  border-radius: 16px;
+}
+.about .info button img {
+  width: 24px;
+  height: 24px;
+}
+.about .info .btn-left {
+  position: absolute;
+  left: -40px;
+  top: 221px;
+}
+.about .info .btn-right {
+  position: absolute;
+  top: 221px;
+  right: -40px;
+}
+.about .info .img-posit {
+  position: absolute;
+  top: 500px;
+  left: 550px;
+}
+.about .info img {
+  width: 112px;
+  height: 112px;
+}
+.about .info .info-text {
+  max-width: 70%;
+  padding-top: 54px;
+  padding-bottom: 100px;
+  margin: auto;
+}
+.about .info .info-text p {
+  padding-top: 30px;
+  font: 600 18px Playfair Display;
+  color: #707070;
+  text-align: center;
+}
+.about .info .info-text .tittle {
+  font: 700 32px Playfair Display;
+  color: #603809;
+}
+.about .info .info-text .tittle-name {
+  font: 400 20px Playfair Display;
+  color: #707070;
+}
+
+.backgr-coffe {
+  margin-top: 82px;
+  background-image: url(/picture/amazing/Group\ 38.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 374px;
+}
+
+footer {
+  background-image: url(/picture/Group\ 62.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+footer .container {
+  padding-top: 72px;
+  max-width: 1180px;
+  margin: auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  gap: 66px;
+}
+footer .container div {
+  max-width: 25%;
+}
+footer .container .first {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 20px;
+}
+footer .container .first .tittle {
+  font: 400 54px Clicker Script;
+  color: #FFFFFF;
+}
+footer .container .first p {
+  font: 400 14px Playfair Display;
+  color: #FFFFFF;
+}
+footer .container .first .icons {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 20px;
+}
+footer .container .first .icons img {
+  width: 24px;
+  height: 24px;
+}
+footer .container .tittle {
+  font: 700 26px Playfair Display;
+  color: #FFFFFF;
+}
+footer .container nav {
+  padding-top: 52px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 20px;
+}
+footer .container nav p {
+  font: 400 18px Playfair Display;
+  color: #FFFFFF;
+}
