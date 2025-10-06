@@ -1,0 +1,55 @@
+
+footer {
+    background-image: url(/picture/Group\ 62.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    .container {
+        padding-top: 72px;
+        max-width: 1180px;
+        margin: auto;
+        @include flex-box(space-between, row, start, 66px);
+
+        div {
+            max-width: 25%;
+        }
+
+        .first {
+            @include flex-box(start, column, start, 20px);
+
+            .tittle {
+                @include default-font(400, 54px, Clicker Script, start, #FFFFFF);
+            }
+
+            p {
+            @include default-font(400, 14px, Playfair Display, start, #FFFFFF);
+            }
+
+            .icons {
+                display: flex;
+                gap: 20px;
+
+                img {
+                    width: 24px;
+                    height: 24px;
+                }
+            }
+        }
+
+        .tittle {
+            @include default-font(700, 26px, Playfair Display, start, #FFFFFF);
+        }
+
+        nav {
+            padding-top: 52px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+
+            p {
+                @include default-font(400, 14px, Playfair Display, start, #FFFFFF);
+            }
+        }
+    }
+}

@@ -1,158 +1,32 @@
-@font-face {
-    font-family: Playfair Display;
-    src: url(/fonts/PlayfairDisplay-Bold.ttf);
-    font-weight: 700;
-}
-
-@font-face {
-    font-family: Clicker Script;
-    src: url(/fonts/ClickerScript-Regular.ttf);
-    font-weight: 400;
-}
-
-@font-face {
-    font-family: Playfair Display;
-    src: url(/fonts/PlayfairDisplay-Medium.ttf);
-    font-weight: 500;
-}
-
-@font-face {
-    font-family: Playfair Display;
-    src: url(/fonts/PlayfairDisplay-Regular.ttf);
-    font-weight: 400;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    border: none;
-    box-sizing: border-box;
-    background-color: transparent;
-}
-
-body {
-    background-color: #FFFFFF;
-}
-
-.main-container {
-    max-width: 100%;
-    background-image: url(/picture/background.svg);
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-}
-
-header {
-    padding-top: 20px;
-    max-width: 1180px;
-    margin: auto;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-
-    img {
-        width: 94px;
-        height: 46px;
-    }
-
-    nav {
-        display: flex;
-        gap: 42px;
-
-        p {
-            font: 500 14px Playfair Display;
-            color: #FFFFFF;
-        }
-    }
-
-    .buttons button {
-        width: 100px;
-        height: 48px;
-        font: 500 14px Playfair Display;
-        color: #FFFFFF;
-
-        &:last-child {
-            border-radius: 24px;
-            background-color: #F9C06A;
-            box-shadow: 0px 6px 12px 0px #F9C06A38;
-            color: #1E1E1E;
-        }
-    }
-}
-
-.preview {
-    padding-top: 116px;
-    max-width: 1180px;
-    margin: auto;
-
-    .preview-info {
-        padding-bottom: 95px;
-        max-width: 50%;
-        display: flex;
-        flex-direction: column;
-
-        .pr-title {
-            font: 500 22px Playfair Display;
-            color: #FFFFFF;
-        }
-
-        h1 {
-            font: 400 220px Clicker Script;
-            color: #FFFFFF;
-        }
-
-        p {
-            font: 400 20px Playfair Display;
-            color: #FFFFFF;
-        }
-
-        button {
-            margin-top: 20px;
-            width: 134px;
-            height: 48px;
-            border-radius: 24px;
-            background-color: #F9C06A;
-            box-shadow: 0px 6px 12px 0px #F9C06A38;
-            font: 700 16px Playfair Display;
-            color: #1E1E1E;
-        }
-    }
-
-}
+@import './font';
+@import './mixin';
+@import './none';
+@import './header';
+@import './preview';
+@import './footer';
 
 .favorite {
     padding-top: 82px;
     max-width: 1180px;
     margin: auto;
-    display: flex;
-    gap: 95px;
-    justify-content: space-between;
-    align-items: center;
+    @include flex-box(space-between, row, center, 95px);
 
     .fav-info {
         max-width: 50%;
-        display: flex;
-        flex-direction: column;
-        gap: 29px;
+        @include flex-box(start, column, start, 29px);
 
         .fav-title {
-            font: 700 54px Playfair Display;
-            color: #603809;
+            @include default-font(700, 54px, Playfair Display, start, #603809);
         }
 
         p {
-            font: 400 20px Playfair Display;
-            color: #707070;
+            @include default-font(400, 20px, Playfair Display, start, #707070);
         }
 
         button {
-            width: 134px;
-            height: 48px;
-            border-radius: 24px;
-            background-color: #F9C06A;
+            @include default-button(134px, 48px, #F9C06A, 24px);
             box-shadow: 0px 6px 12px 0px #F9C06A38;
-            font: 700 16px Playfair Display;
-            color: #1E1E1E;
+            @include default-font (700, 16px, Playfair Display, center, #1E1E1E);
         }
 
 
@@ -171,15 +45,11 @@ header {
 
     .menu-title {
         padding-bottom: 16px;
-        text-align: center;
-        font: 700 54px Playfair Display;
-        color: #603809;
+        @include default-font (700, 54px, Playfair Display, center, #603809);
     }
 
     p {
-        text-align: center;
-        font: 400 20pxPlayfair Display;
-        color: #707070;
+        @include default-font (400, 20px, Playfair Display, center, #707070);
     }
 
     .menu-coffe {
@@ -197,35 +67,26 @@ header {
                 position: absolute;
                 bottom: -25px;
                 left: 73px;
-                width: 134px;
-                height: 48px;
-                background-color: #F9C06A;
-                border-radius: 24px;
+                @include default-button(134px, 48px, #F9C06A, 24px);
                 box-shadow: 0px 6px 12px 0px #F9C06A38;
-                font: 700 16px Playfair Display;
-                color: #1E1E1E;
+                @include default-font (700, 16px, Playfair Display, #1E1E1E);
             }
 
             .info {
                 padding-top: 14px;
                 padding-bottom: 42px;
-                display: flex;
-                flex-direction: column;
-                gap: 6px;
+                @include flex-box(start, column, start, 6px);
 
                 &:first-child {
-                    font: 700 22px Playfair Display;
-                    color: #603809;
+                    @include default-font(700, 22px, Playfair Display, start, #603809);
                 }
 
                 p {
-                    font: 400 16px Playfair Display;
-                    color: #1E1E1E;
+                    @include default-font(400, 16px, Playfair Display, start, #1E1E1E);
                 }
 
                 :last-child {
-                    font: 700 18px Playfair Display;
-                    color: #603809;
+                    @include default-font(700, 18px, Playfair Display, start, #603809);
                 }
             }
         }
@@ -238,16 +99,12 @@ header {
     margin: auto;
 
     .tittle {
-        font: 700 54px Playfair Display;
-        color: #603809;
-        text-align: center;
+        @include default-font(700, 54px, Playfair Display, center, #603809);
         padding-bottom: 16px;
     }
 
     p {
-        font: 400 20px Playfair Display;
-        color: #707070;
-        text-align: center;
+        @include default-font(400, 20px, Playfair Display, center, #707070);
     }
 
     .different-blocks {
@@ -265,10 +122,7 @@ header {
             padding: 36px 40px;
             background-color: #FFF9F1;
             border: 1px solid #F9C06A6B;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
+            @include flex-box(center, column, center, 0);
 
             img {
                 width: 88px;
@@ -277,19 +131,15 @@ header {
 
             div {
                 padding-top: 25px;
-                display: flex;
-                flex-direction: column;
-                gap: 8px;
+                @include flex-box(start, column, start, 8px);
 
 
                 p:first-child {
-                    font: 700 28px Playfair Display;
-                    color: #603809;
+                    @include default-font(700, 28px, Playfair Display, start, #603809);
                 }
 
                 p {
-                    font: 400 20px Playfair Display;
-                    color: #707070;
+                    @include default-font(400, 20px, Playfair Display, start, #707070);
                 }
 
             }
@@ -298,31 +148,22 @@ header {
 
     .different-foot {
         padding-top: 32px;
-        display: flex;
-        flex-direction: column;
-        gap: 24px;
-        align-items: center;
+        @include flex-box(start, column, center, 24px);
 
         p {
             max-width: 50%;
-            font: 400 20px Playfair Display;
-            color: #707070;
+            @include default-font(400, 20px, Playfair Display, start, #707070);
 
 
             span {
-                font: 700 30px Playfair Display;
-                color: #603809;
+                @include default-font(700, 30px, Playfair Display, start, #603809);
             }
         }
 
         button {
-            width: 134px;
-            height: 48px;
-            background-color: #F9C06A;
-            border-radius: 24px;
+            @include default-button(134px, 48px, #F9C06A, 24px);
             box-shadow: 0px 6px 12px 0px #F9C06A38;
-            font: 700 16px Playfair Display;
-            color: #1E1E1E;
+            @include default-font(700, 16px, Playfair Display, center, #1E1E1E);
         }
     }
 }
@@ -346,28 +187,20 @@ header {
 
         .info {
             max-width: 50%;
-            display: flex;
-            flex-direction: column;
-            gap: 22px;
+            @include flex-box(start, column, start, 22px);
 
             h3 {
-                font: 700 54px Playfair Display;
-                color: #FFFFFF;
+                @include default-font(700, 54px, Playfair Display, start, #FFFFFF);
             }
 
             p {
-                font: 400 20px Playfair Display;
-                color: #FFFFFF;
+                @include default-font(400, 20px, Playfair Display, start, #FFFFFF);
             }
 
             button {
-                width: 134px;
-                height: 48px;
-                background-color: #F9C06A;
+                @include default-button(134px, 48px, #F9C06A, 24px);
                 box-shadow: 0px 6px 12px 0px #F9C06A38;
-                border-radius: 24px;
-                font: 700 16px Playfair Display;
-                color: #1E1E1E;
+                @include default-font(700, 16px, Playfair Display, center, #1E1E1E);
             }
         }
     }
@@ -379,16 +212,12 @@ header {
     margin: auto;
 
     h3 {
-        font: 700 54px Playfair Display;
-        color: #603809;
-        text-align: center;
+        @include default-font(700, 54px, Playfair Display, center, #603809);
         padding-bottom: 16px;
     }
 
     p {
-        font: 400 20px Playfair Display;
-        color: #707070;
-        text-align: center;
+        @include default-font(400, 20px, Playfair Display, center, #707070);
     }
 
     .info {
@@ -398,11 +227,8 @@ header {
         border: 1px solid #F9C06A6B;
 
         button {
-            width: 82px;
-            height: 82px;
-            background-color: #F9C06A;
+            @include default-button(82px, 82px, #F9C06A, 16px);
             box-shadow: 0px 6px 12px 0px #F9C06A38;
-            border-radius: 16px;
 
             img {
                 width: 24px;
@@ -444,19 +270,15 @@ header {
 
             p {
                 padding-top: 30px;
-                font: 600 18px Playfair Display;
-                color: #707070;
-                text-align: center;
+                @include default-font(600, 18px, Playfair Display, center, #707070);
             }
 
             .tittle {
-                font: 700 32px Playfair Display;
-                color: #603809;
+                @include default-font(700, 32px, Playfair Display, start, #603809);
             }
 
             .tittle-name {
-                font: 400 20px Playfair Display;
-                color: #707070;
+                @include default-font(400, 20px, Playfair Display, start, #707070);
             }
 
 
@@ -473,67 +295,4 @@ header {
     background-position: center;
     width: 100%;
     height: 374px;
-}
-
-footer {
-    background-image: url(/picture/Group\ 62.svg);
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-
-    .container {
-        padding-top: 72px;
-        max-width: 1180px;
-        margin: auto;
-        display: flex;
-        justify-content: space-between;
-        gap: 66px;
-
-        div {
-            max-width: 25%;
-        }
-
-        .first {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-
-            .tittle {
-                font: 400 54px Clicker Script;
-                color: #FFFFFF;
-            }
-
-            p {
-                font: 400 14px Playfair Display;
-                color: #FFFFFF;
-            }
-
-            .icons {
-                display: flex;
-                gap: 20px;
-
-                img {
-                    width: 24px;
-                    height: 24px;
-                }
-            }
-        }
-
-        .tittle {
-            font: 700 26px Playfair Display;
-            color: #FFFFFF;
-        }
-
-        nav {
-            padding-top: 52px;
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-
-            p {
-                font: 400 18px Playfair Display;
-                color: #FFFFFF;
-            }
-        }
-    }
 }

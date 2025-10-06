@@ -1,0 +1,68 @@
+footer {
+  background-image: url(/picture/Group\ 62.svg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+footer .container {
+  padding-top: 72px;
+  max-width: 1180px;
+  margin: auto;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-pack: justify;
+      -ms-flex-pack: justify;
+          justify-content: space-between;
+  gap: 66px;
+}
+footer .container div {
+  max-width: 25%;
+}
+footer .container .first {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 20px;
+}
+footer .container .first .tittle {
+  font: 400 54px Clicker Script;
+  color: #FFFFFF;
+}
+footer .container .first p {
+  font: 400 14px Playfair Display;
+  color: #FFFFFF;
+}
+footer .container .first .icons {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  gap: 20px;
+}
+footer .container .first .icons img {
+  width: 24px;
+  height: 24px;
+}
+footer .container .tittle {
+  font: 700 26px Playfair Display;
+  color: #FFFFFF;
+}
+footer .container nav {
+  padding-top: 52px;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+      -ms-flex-direction: column;
+          flex-direction: column;
+  gap: 20px;
+}
+footer .container nav p {
+  font: 400 18px Playfair Display;
+  color: #FFFFFF;
+}

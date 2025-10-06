@@ -1,0 +1,22 @@
+@mixin flex-box ($jc, $fd, $ai, $g) {
+    display: flex;
+    justify-content: $jc;
+    flex-direction: $fd;
+    align-items: $ai;
+    gap: $g;
+}
+
+@mixin default-button ($w, $h, $bc, $br){
+    width: $w;
+    height: $h;
+    background-color: $bc;
+    border-radius: $br;
+}
+
+@mixin default-font ($fw, $fs, $ff, $ai, $c){
+    font-weight: $fw;
+    font-size: $fs;
+    font-family: $ff;
+    align-items: $ai;
+    color: $c;
+}

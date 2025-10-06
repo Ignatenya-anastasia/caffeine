@@ -1,0 +1,33 @@
+
+.preview {
+    padding-top: 116px;
+    max-width: 1180px;
+    margin: auto;
+
+    .preview-info {
+        padding-bottom: 95px;
+        max-width: 50%;
+        display: flex;
+        flex-direction: column;
+
+        .pr-title {
+            @include default-font(500, 22px, Playfair Display, start, #FFFFFF);
+        }
+
+        h1 {
+            @include default-font(400, 220px, Clicker Script, start, #FFFFFF);
+        }
+
+        p {
+            @include default-font(400, 20px, Playfair Display, start, #FFFFFF);
+        }
+
+        button {
+            margin-top: 20px;
+            @include default-button(134px, 48px, #F9C06A, 24px);
+            box-shadow: 0px 6px 12px 0px #F9C06A38;
+            @include default-font(700, 16px, Playfair Display, start, #1E1E1E);
+        }
+    }
+
+}
